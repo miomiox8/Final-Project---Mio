@@ -98,8 +98,8 @@
     "dailyDraft": {
       "meeting": "CS110-2026-12-01",
       "worked": "Today I uploaded all the drawings I did after scanning them. Paul and I converted the PDF files into PNG, then we installed Ibis Paint x, to color our images. I finished two of them and started the third, it is almost done.",
-      "next": "",
-      "blocker": "",
+      "next": "I will finish drawing the rest of the drawings and then also color them.",
+      "blocker": "The one hour free limit on the coloring app.",
       "evidence": ""
     },
     "requirements": [
@@ -236,6 +236,22 @@
         "worked": "Today I decided how many levels the game will have and what I need to draw for each level. Also, I sketched out a few designs for the main character.",
         "next": "Next, I will draw official art for the game.",
         "blocker": "Nothing",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Create the character designs",
+            "due": "2026-11-23T13:22",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "revision": 1,
+        "worked": "Today I uploaded all the drawings I did after scanning them. Paul and I converted the PDF files into PNG, then we installed Ibis Paint x, to color our images. I finished two of them and started the third, it is almost done.",
+        "next": "I will finish drawing the rest of the drawings and then also color them.",
+        "blocker": "The one hour free limit on the coloring app.",
         "evidence": "",
         "tasks": [
           {
