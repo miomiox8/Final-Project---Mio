@@ -97,8 +97,8 @@
     "evidence": {},
     "dailyDraft": {
       "meeting": "CS110-2026-12-03",
-      "worked": "I had finished",
-      "next": "",
+      "worked": "I had finished all the drawings so Paul helped me upload them. Paul, Daniel and I colored the images and finished them.",
+      "next": "Assist everyone with any task they need.",
       "blocker": "",
       "evidence": ""
     },
@@ -252,6 +252,22 @@
         "worked": "Today I uploaded all the drawings I did after scanning them. Paul and I converted the PDF files into PNG, then we installed Ibis Paint x, to color our images. I finished two of them and started the third, it is almost done.",
         "next": "I will finish drawing the rest of the drawings and then also color them.",
         "blocker": "The one hour free limit on the coloring app.",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Create the character designs",
+            "due": "2026-11-23T13:22",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "revision": 1,
+        "worked": "I had finished all the drawings so Paul helped me upload them. Paul, Daniel and I colored the images and finished them.",
+        "next": "Assist everyone with any task they need.",
+        "blocker": "",
         "evidence": "",
         "tasks": [
           {
