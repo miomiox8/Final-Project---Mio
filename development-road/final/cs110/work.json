@@ -97,8 +97,8 @@
     "evidence": {},
     "dailyDraft": {
       "meeting": "CS110-2026-12-10",
-      "worked": "Today I made some more furniture and I",
-      "next": "",
+      "worked": "Today I made some more furniture and I created a progress report with Paul about everything we've worked on, done, or the issues we are facing.",
+      "next": "I will do whatever is needed from me",
       "blocker": "",
       "evidence": ""
     },
@@ -283,6 +283,22 @@
         "revision": 1,
         "worked": "Today the zip folder with our game was not loading for me so I was just trying to fix that. For Paul, he opened it but the code for the game itself needs to be fixed.",
         "next": "I will just help anyone who needs help.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Create the character designs",
+            "due": "2026-11-23T13:22",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "revision": 1,
+        "worked": "Today I made some more furniture and I created a progress report with Paul about everything we've worked on, done, or the issues we are facing.",
+        "next": "I will do whatever is needed from me",
         "blocker": "",
         "evidence": "",
         "tasks": [
