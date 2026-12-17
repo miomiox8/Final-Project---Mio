@@ -96,10 +96,10 @@
     },
     "evidence": {
       "core": {
-        "result": "Our full game is fully functional:",
-        "test": "",
-        "link": "",
-        "done": false
+        "result": "Our full game is fully functional: The play button works, the block black and emoji matching game works. The buttons to buy furniture and upgrade it also functions. The drawing pngs have also been uploaded into the game. There are also levels that the player has to complete, so that is also a feature that works.",
+        "test": "Used ChatGpt for coding help, Isaias input the code for the game and uploaded the pngs, we expected everything to work and we observed that the buttons are all interactive and the player is able to use them.",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": true
       }
     },
     "dailyDraft": {
