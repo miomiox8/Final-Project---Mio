@@ -100,6 +100,12 @@
         "test": "Used ChatGpt for coding help, Isaias input the code for the game and uploaded the pngs, we expected everything to work and we observed that the buttons are all interactive and the player is able to use them.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
         "done": true
+      },
+      "save": {
+        "result": "When we were still building the game, it wouldn't open for the rest of us and only opened for Isaias. It would open for Daniel, Jonathan, and Paul, however, it wouldn't actually start the game or show anything. However, that was happening because there was an issue with the code but that's been fixed now, there was an issue with sharing the zip but it was compressed and now it is fixed.",
+        "test": "",
+        "link": "",
+        "done": false
       }
     },
     "dailyDraft": {
