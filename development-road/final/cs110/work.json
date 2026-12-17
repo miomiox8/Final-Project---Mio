@@ -102,9 +102,63 @@
         "done": true
       },
       "save": {
-        "result": "When we were still building the game, it wouldn't open for the rest of us and only opened for Isaias. It would open for Daniel, Jonathan, and Paul, however, it wouldn't actually start the game or show anything. However, that was happening because there was an issue with the code but that's been fixed now, there was an issue with sharing the zip but it was compressed and now it is fixed.",
+        "result": "Our game, JayJay’s Moving In, is fully functional. The Play button works, and players can access the four rooms in the house. Players can play the built-in Block Blast and Emoji Match games to earn coins. They can use those coins to purchase and upgrade furniture and unlock new rooms. We also uploaded PNG drawings into the game, and players have to complete levels to continue progressing.",
+        "test": "Input: Click the Play button and interact with the different game features.\nExpected: The game opens, the mini-games work, and players can earn coins to purchase furniture and unlock rooms.\nObserved: All buttons are interactive, the mini-games work, and players can progress through the game as expected.",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": true
+      },
+      "branch": {
+        "result": "During development, we experienced an issue where the game would only open properly for Isaias. Daniel, Jonathan, and Paul could open the game, but it would not actually start or display anything. We discovered that there was an issue with the code and how the ZIP file was being shared. After fixing the issue and properly compressing the ZIP file, the game was able to open correctly for everyone.",
+        "test": "Input: Complete a level, earn coins, and attempt to unlock a new room.\nExpected: The game recognizes the player's progress and allows them to continue when they meet the requirements.\nObserved: Players can complete levels, earn coins, and use their coins to unlock game features.",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": true
+      },
+      "access": {
+        "result": "Our game has interactive buttons that allow players to navigate through the menus and access different features. Players can click Play, enter mini-games, purchase furniture, upgrade items, and unlock rooms. We designed the interface to make it easy for players to understand what they need to do to progress through the game.",
         "test": "",
-        "link": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "tests": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "modular": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "external": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "levels": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "tshirt": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "ai-promo": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "project-mark": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
         "done": false
       }
     },
