@@ -94,7 +94,14 @@
       "personal": "In my role, I will create all the 2d drawings/visual assets. I need to draw them and then scan it to upload it online. I will also assist my team members with whatever other tasks needed. I understand the pipeline and the work that is expected from me.",
       "questions": "None for now."
     },
-    "evidence": {},
+    "evidence": {
+      "core": {
+        "result": "Our full game is fully functional:",
+        "test": "",
+        "link": "",
+        "done": false
+      }
+    },
     "dailyDraft": {
       "meeting": "CS110-2026-12-10",
       "worked": "Today I made some more furniture and I created a progress report with Paul about everything we've worked on, done, or the issues we are facing.",
