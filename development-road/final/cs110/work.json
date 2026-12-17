@@ -115,57 +115,57 @@
       },
       "access": {
         "result": "Our game has interactive buttons that allow players to navigate through the menus and access different features. Players can click Play, enter mini-games, purchase furniture, upgrade items, and unlock rooms. We designed the interface to make it easy for players to understand what they need to do to progress through the game.",
-        "test": "",
+        "test": "Input: Use the mouse to click different buttons throughout the game.\nExpected: Each button should respond correctly and take the player to the selected feature.\nObserved: The buttons respond correctly, allowing players to navigate and interact with the game.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "tests": {
-        "result": "",
-        "test": "",
+        "result": "We tested the different features of our game to make sure they worked properly. We checked the Play button, both mini-games, furniture purchases, furniture upgrades, and room unlocking. We also fixed an issue that prevented some team members from opening the game correctly.",
+        "test": "Input: Click different buttons, play the mini-games, and try purchasing and upgrading furniture.\nExpected: All features should work without causing errors or preventing the player from progressing.\nObserved: The main features responded correctly during our testing, and the previous game-opening issue was fixed.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "modular": {
-        "result": "",
-        "test": "",
+        "result": "Our game is made up of different features that work together to create the full experience. These include the main menu, Block Blast, Emoji Match, furniture purchasing, furniture upgrades, room unlocking, and level progression. Each feature contributes to a different part of the game and helps the player work toward completing their house.",
+        "test": "Input: Use the mini-games, furniture shop, and room unlocking features.\nExpected: Each feature should perform its intended function without interfering with the other features.\nObserved: The different features work together and allow players to progress through the game.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "external": {
-        "result": "",
-        "test": "",
+        "result": "During development, our team members tested the game and discovered that some people were having trouble opening it. Isaias was able to open it, but Daniel, Jonathan, and Paul were experiencing an issue where the game would open without actually starting. We worked on fixing the problem and discovered that the ZIP file needed to be shared and compressed properly. After making the changes, the issue was resolved.",
+        "test": "Input: Have different team members download and open the shared game.\nExpected: Everyone should be able to launch the game and access the main menu.\nObserved: After fixing the ZIP file issue, the game was able to open properly for the team.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "levels": {
-        "result": "",
-        "test": "",
+        "result": "Our game includes levels that players have to complete to make progress. Players can earn coins by playing Block Blast and Emoji Match, which they can use to purchase furniture and unlock different rooms. The game gives players different objectives as they work toward completing their house. The mini-games and house-building features work together to create the overall gameplay experience.",
+        "test": "Input: Play through the available levels and complete the objectives.\nExpected: Players should be able to complete the levels, earn rewards, and make progress toward unlocking rooms.\nObserved: Players can complete levels, earn coins, and use those coins to purchase furniture and unlock rooms.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "tshirt": {
-        "result": "",
-        "test": "",
+        "result": "We plan to create a custom T-shirt design based on JayJay’s Moving In. The design will include the game's name and a graphic related to the house-building theme. We will create a shirt mockup to show what the design would look like when printed.",
+        "test": "Input: Create the design and place it onto a T-shirt mockup.\nExpected: The design should be readable, original, and connected to our game.\nObserved: To be completed after creating and exporting the design.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "ai-promo": {
-        "result": "",
-        "test": "",
+        "result": "We plan to create an AI-assisted promotional illustration for JayJay’s Moving In. The illustration will represent the game's house-building theme and show the fun and creative experience players get from decorating their own home. We will save the AI tool name, prompt, selected image, and any edits made to the final illustration.",
+        "test": "Input: Generate a promotional illustration using an AI image generator.\nExpected: The illustration should represent our game and its main features.\nObserved: To be completed after selecting and editing the final illustration.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "project-mark": {
-        "result": "",
-        "test": "",
+        "result": "We plan to create an original logo for JayJay’s Moving In that represents the game's identity. The logo will include the game title and a design connected to moving into and decorating a house. We will use the logo in the game or promotional materials to make the project look more professional.",
+        "test": "Input: Create a logo and add it to a project-related design or game screen.\nExpected: The logo should be clear, readable, and recognizable as part of our game.\nObserved: To be completed after creating and adding the logo.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       }
     },
     "dailyDraft": {
-      "meeting": "CS110-2026-12-10",
-      "worked": "Today I made some more furniture and I created a progress report with Paul about everything we've worked on, done, or the issues we are facing.",
-      "next": "I will do whatever is needed from me",
+      "meeting": "CS110-2026-12-17",
+      "worked": "I worked on finishing all the reports and documenting our whole game-making process.",
+      "next": "I will bid farewell to those I met along the way. The journey was entertaining, and I will miss the friends I made along the way.",
       "blocker": "",
       "evidence": ""
     },
@@ -366,6 +366,22 @@
         "revision": 1,
         "worked": "Today I made some more furniture and I created a progress report with Paul about everything we've worked on, done, or the issues we are facing.",
         "next": "I will do whatever is needed from me",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Create the character designs",
+            "due": "2026-11-23T13:22",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "revision": 1,
+        "worked": "I worked on finishing all the reports and documenting our whole game-making process.",
+        "next": "I will bid farewell to those I met along the way. The journey was entertaining, and I will miss the friends I made along the way.",
         "blocker": "",
         "evidence": "",
         "tasks": [
